@@ -1,0 +1,5 @@
+{
+  "name": "Vocabulary Builder",
+  "description": "An application to help you learn new vocabulary words with their definitions, pronunciations, origins, and example sentences in a fun, scrollable interface.",
+  "requestFramePermissions": []
+}
